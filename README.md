@@ -1,5 +1,11 @@
 # DocLens AI — Notebook-style document Q&A
 
+## Live demos
+
+- [Railway](https://doclens-production-6a6e1a01.up.railway.app) — latest independent build succeeded.
+- [Render](https://madhu-doclens-ai-v2.onrender.com) — configured independent service; check build status before use.
+
+
 Independent portfolio codebase. Original responsive HTML/CSS/JavaScript interface with sidebar, dashboard metrics, loading states, subtle motion and reduced-motion support.
 
 ## Stack
@@ -25,4 +31,4 @@ Open http://localhost:8080. API docs: /docs.
 LLM_API_KEY, LLM_MODEL, LLM_ACCESS_TOKEN and optional LLM_BASE_URL are private server variables. Never commit credentials.
 
 ## Deployment
-Build Dockerfile with root directory blank; health check /health. Public demo URL not yet assigned to this independent source. See VALIDATION.md.
+Build Dockerfile with root directory blank; health check /health. See VALIDATION.md.
